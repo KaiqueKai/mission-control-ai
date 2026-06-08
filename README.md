@@ -4,7 +4,7 @@
 
 * Kaique Da Silva Assis — RM 572718
 * Andre Debiazzi — RM 569062
-* Vinicius Cristal de Oliveira — RM 572048
+* Vinicius Cristal de Oliveira — RM 572049
 
 ## Objetivo
 
